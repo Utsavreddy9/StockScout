@@ -1,0 +1,1502 @@
+[
+  {
+    "name": "Coffee beans",
+    "category": "Coffee",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Whole beans for grinding to order",
+    "shelf": 2,
+    "alert": 5,
+    "target": 30,
+    "price": 4.0
+  },
+  {
+    "name": "House espresso blend",
+    "category": "Coffee",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Whole beans for grinding to order",
+    "shelf": 9,
+    "alert": 5,
+    "target": 30,
+    "price": 5.37
+  },
+  {
+    "name": "Decaf espresso",
+    "category": "Coffee",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Whole beans for grinding to order",
+    "shelf": 16,
+    "alert": 5,
+    "target": 30,
+    "price": 6.74
+  },
+  {
+    "name": "Colombian medium roast",
+    "category": "Coffee",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Whole beans for grinding to order",
+    "shelf": 23,
+    "alert": 5,
+    "target": 30,
+    "price": 8.11
+  },
+  {
+    "name": "Ethiopian light roast",
+    "category": "Coffee",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Whole beans for grinding to order",
+    "shelf": 6,
+    "alert": 5,
+    "target": 30,
+    "price": 9.48
+  },
+  {
+    "name": "Brazilian dark roast",
+    "category": "Coffee",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Whole beans for grinding to order",
+    "shelf": 13,
+    "alert": 5,
+    "target": 30,
+    "price": 10.85
+  },
+  {
+    "name": "Guatemalan single origin",
+    "category": "Coffee",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Whole beans for grinding to order",
+    "shelf": 20,
+    "alert": 5,
+    "target": 30,
+    "price": 12.22
+  },
+  {
+    "name": "Sumatran blend",
+    "category": "Coffee",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Whole beans for grinding to order",
+    "shelf": 3,
+    "alert": 5,
+    "target": 30,
+    "price": 13.59
+  },
+  {
+    "name": "Breakfast blend",
+    "category": "Coffee",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Whole beans for grinding to order",
+    "shelf": 10,
+    "alert": 5,
+    "target": 30,
+    "price": 14.96
+  },
+  {
+    "name": "Cold brew blend",
+    "category": "Coffee",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Whole beans for grinding to order",
+    "shelf": 17,
+    "alert": 5,
+    "target": 30,
+    "price": 16.33
+  },
+  {
+    "name": "English breakfast tea",
+    "category": "Tea",
+    "unit": "pouches",
+    "sizes": [
+      "50 g",
+      "100 g",
+      "250 g"
+    ],
+    "spec": "Loose-leaf tea or herbal infusion",
+    "shelf": 24,
+    "alert": 5,
+    "target": 30,
+    "price": 17.7
+  },
+  {
+    "name": "Earl Grey tea",
+    "category": "Tea",
+    "unit": "pouches",
+    "sizes": [
+      "50 g",
+      "100 g",
+      "250 g"
+    ],
+    "spec": "Loose-leaf tea or herbal infusion",
+    "shelf": 7,
+    "alert": 5,
+    "target": 30,
+    "price": 4.07
+  },
+  {
+    "name": "Jasmine green tea",
+    "category": "Tea",
+    "unit": "pouches",
+    "sizes": [
+      "50 g",
+      "100 g",
+      "250 g"
+    ],
+    "spec": "Loose-leaf tea or herbal infusion",
+    "shelf": 14,
+    "alert": 5,
+    "target": 30,
+    "price": 5.44
+  },
+  {
+    "name": "Sencha tea",
+    "category": "Tea",
+    "unit": "pouches",
+    "sizes": [
+      "50 g",
+      "100 g",
+      "250 g"
+    ],
+    "spec": "Loose-leaf tea or herbal infusion",
+    "shelf": 21,
+    "alert": 5,
+    "target": 30,
+    "price": 6.81
+  },
+  {
+    "name": "Peppermint tea",
+    "category": "Tea",
+    "unit": "pouches",
+    "sizes": [
+      "50 g",
+      "100 g",
+      "250 g"
+    ],
+    "spec": "Loose-leaf tea or herbal infusion",
+    "shelf": 4,
+    "alert": 5,
+    "target": 30,
+    "price": 8.18
+  },
+  {
+    "name": "Chamomile tea",
+    "category": "Tea",
+    "unit": "pouches",
+    "sizes": [
+      "50 g",
+      "100 g",
+      "250 g"
+    ],
+    "spec": "Loose-leaf tea or herbal infusion",
+    "shelf": 11,
+    "alert": 5,
+    "target": 30,
+    "price": 9.55
+  },
+  {
+    "name": "Hibiscus tea",
+    "category": "Tea",
+    "unit": "pouches",
+    "sizes": [
+      "50 g",
+      "100 g",
+      "250 g"
+    ],
+    "spec": "Loose-leaf tea or herbal infusion",
+    "shelf": 18,
+    "alert": 5,
+    "target": 30,
+    "price": 10.92
+  },
+  {
+    "name": "Rooibos tea",
+    "category": "Tea",
+    "unit": "pouches",
+    "sizes": [
+      "50 g",
+      "100 g",
+      "250 g"
+    ],
+    "spec": "Loose-leaf tea or herbal infusion",
+    "shelf": 25,
+    "alert": 5,
+    "target": 30,
+    "price": 12.29
+  },
+  {
+    "name": "Masala chai",
+    "category": "Tea",
+    "unit": "pouches",
+    "sizes": [
+      "50 g",
+      "100 g",
+      "250 g"
+    ],
+    "spec": "Loose-leaf tea or herbal infusion",
+    "shelf": 8,
+    "alert": 5,
+    "target": 30,
+    "price": 13.66
+  },
+  {
+    "name": "Oolong tea",
+    "category": "Tea",
+    "unit": "pouches",
+    "sizes": [
+      "50 g",
+      "100 g",
+      "250 g"
+    ],
+    "spec": "Loose-leaf tea or herbal infusion",
+    "shelf": 15,
+    "alert": 5,
+    "target": 30,
+    "price": 15.03
+  },
+  {
+    "name": "Whole milk",
+    "category": "Milk & cream",
+    "unit": "cartons",
+    "sizes": [
+      "250 mL",
+      "500 mL",
+      "1 L"
+    ],
+    "spec": "Carton for the caf\u00e9 beverage station",
+    "shelf": 22,
+    "alert": 5,
+    "target": 30,
+    "price": 16.4
+  },
+  {
+    "name": "Skim milk",
+    "category": "Milk & cream",
+    "unit": "cartons",
+    "sizes": [
+      "250 mL",
+      "500 mL",
+      "1 L"
+    ],
+    "spec": "Carton for the caf\u00e9 beverage station",
+    "shelf": 5,
+    "alert": 5,
+    "target": 30,
+    "price": 17.77
+  },
+  {
+    "name": "Lactose-free milk",
+    "category": "Milk & cream",
+    "unit": "cartons",
+    "sizes": [
+      "250 mL",
+      "500 mL",
+      "1 L"
+    ],
+    "spec": "Carton for the caf\u00e9 beverage station",
+    "shelf": 12,
+    "alert": 5,
+    "target": 30,
+    "price": 4.14
+  },
+  {
+    "name": "Half and half",
+    "category": "Milk & cream",
+    "unit": "cartons",
+    "sizes": [
+      "250 mL",
+      "500 mL",
+      "1 L"
+    ],
+    "spec": "Carton for the caf\u00e9 beverage station",
+    "shelf": 19,
+    "alert": 5,
+    "target": 30,
+    "price": 5.51
+  },
+  {
+    "name": "Heavy cream",
+    "category": "Milk & cream",
+    "unit": "cartons",
+    "sizes": [
+      "250 mL",
+      "500 mL",
+      "1 L"
+    ],
+    "spec": "Carton for the caf\u00e9 beverage station",
+    "shelf": 2,
+    "alert": 5,
+    "target": 30,
+    "price": 6.88
+  },
+  {
+    "name": "Barista oat milk",
+    "category": "Milk & cream",
+    "unit": "cartons",
+    "sizes": [
+      "250 mL",
+      "500 mL",
+      "1 L"
+    ],
+    "spec": "Carton for the caf\u00e9 beverage station",
+    "shelf": 9,
+    "alert": 5,
+    "target": 30,
+    "price": 8.25
+  },
+  {
+    "name": "Almond milk",
+    "category": "Milk & cream",
+    "unit": "cartons",
+    "sizes": [
+      "250 mL",
+      "500 mL",
+      "1 L"
+    ],
+    "spec": "Carton for the caf\u00e9 beverage station",
+    "shelf": 16,
+    "alert": 5,
+    "target": 30,
+    "price": 9.62
+  },
+  {
+    "name": "Soy milk",
+    "category": "Milk & cream",
+    "unit": "cartons",
+    "sizes": [
+      "250 mL",
+      "500 mL",
+      "1 L"
+    ],
+    "spec": "Carton for the caf\u00e9 beverage station",
+    "shelf": 23,
+    "alert": 5,
+    "target": 30,
+    "price": 10.99
+  },
+  {
+    "name": "Coconut milk beverage",
+    "category": "Milk & cream",
+    "unit": "cartons",
+    "sizes": [
+      "250 mL",
+      "500 mL",
+      "1 L"
+    ],
+    "spec": "Carton for the caf\u00e9 beverage station",
+    "shelf": 6,
+    "alert": 5,
+    "target": 30,
+    "price": 12.36
+  },
+  {
+    "name": "Pea milk",
+    "category": "Milk & cream",
+    "unit": "cartons",
+    "sizes": [
+      "250 mL",
+      "500 mL",
+      "1 L"
+    ],
+    "spec": "Carton for the caf\u00e9 beverage station",
+    "shelf": 13,
+    "alert": 5,
+    "target": 30,
+    "price": 13.73
+  },
+  {
+    "name": "Vanilla syrup",
+    "category": "Syrups",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "750 mL",
+      "1 L"
+    ],
+    "spec": "Flavored liquid syrup for hot and iced drinks",
+    "shelf": 20,
+    "alert": 5,
+    "target": 30,
+    "price": 15.1
+  },
+  {
+    "name": "Caramel syrup",
+    "category": "Syrups",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "750 mL",
+      "1 L"
+    ],
+    "spec": "Flavored liquid syrup for hot and iced drinks",
+    "shelf": 3,
+    "alert": 5,
+    "target": 30,
+    "price": 16.47
+  },
+  {
+    "name": "Hazelnut syrup",
+    "category": "Syrups",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "750 mL",
+      "1 L"
+    ],
+    "spec": "Flavored liquid syrup for hot and iced drinks",
+    "shelf": 10,
+    "alert": 5,
+    "target": 30,
+    "price": 17.84
+  },
+  {
+    "name": "Lavender syrup",
+    "category": "Syrups",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "750 mL",
+      "1 L"
+    ],
+    "spec": "Flavored liquid syrup for hot and iced drinks",
+    "shelf": 17,
+    "alert": 5,
+    "target": 30,
+    "price": 4.21
+  },
+  {
+    "name": "Brown sugar syrup",
+    "category": "Syrups",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "750 mL",
+      "1 L"
+    ],
+    "spec": "Flavored liquid syrup for hot and iced drinks",
+    "shelf": 24,
+    "alert": 5,
+    "target": 30,
+    "price": 5.58
+  },
+  {
+    "name": "Pumpkin spice syrup",
+    "category": "Syrups",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "750 mL",
+      "1 L"
+    ],
+    "spec": "Flavored liquid syrup for hot and iced drinks",
+    "shelf": 7,
+    "alert": 5,
+    "target": 30,
+    "price": 6.95
+  },
+  {
+    "name": "Rose syrup",
+    "category": "Syrups",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "750 mL",
+      "1 L"
+    ],
+    "spec": "Flavored liquid syrup for hot and iced drinks",
+    "shelf": 14,
+    "alert": 5,
+    "target": 30,
+    "price": 8.32
+  },
+  {
+    "name": "Maple syrup",
+    "category": "Syrups",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "750 mL",
+      "1 L"
+    ],
+    "spec": "Flavored liquid syrup for hot and iced drinks",
+    "shelf": 21,
+    "alert": 5,
+    "target": 30,
+    "price": 9.69
+  },
+  {
+    "name": "Cinnamon syrup",
+    "category": "Syrups",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "750 mL",
+      "1 L"
+    ],
+    "spec": "Flavored liquid syrup for hot and iced drinks",
+    "shelf": 4,
+    "alert": 5,
+    "target": 30,
+    "price": 11.06
+  },
+  {
+    "name": "Toasted marshmallow syrup",
+    "category": "Syrups",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "750 mL",
+      "1 L"
+    ],
+    "spec": "Flavored liquid syrup for hot and iced drinks",
+    "shelf": 11,
+    "alert": 5,
+    "target": 30,
+    "price": 12.43
+  },
+  {
+    "name": "Cocoa powder",
+    "category": "Pantry",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Dry ingredient for the beverage or bakery station",
+    "shelf": 18,
+    "alert": 5,
+    "target": 30,
+    "price": 13.8
+  },
+  {
+    "name": "Matcha powder",
+    "category": "Pantry",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Dry ingredient for the beverage or bakery station",
+    "shelf": 25,
+    "alert": 5,
+    "target": 30,
+    "price": 15.17
+  },
+  {
+    "name": "Vanilla frappe mix",
+    "category": "Pantry",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Dry ingredient for the beverage or bakery station",
+    "shelf": 8,
+    "alert": 5,
+    "target": 30,
+    "price": 16.54
+  },
+  {
+    "name": "Chocolate frappe mix",
+    "category": "Pantry",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Dry ingredient for the beverage or bakery station",
+    "shelf": 15,
+    "alert": 5,
+    "target": 30,
+    "price": 17.91
+  },
+  {
+    "name": "Chai latte powder",
+    "category": "Pantry",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Dry ingredient for the beverage or bakery station",
+    "shelf": 22,
+    "alert": 5,
+    "target": 30,
+    "price": 4.28
+  },
+  {
+    "name": "Granulated sugar",
+    "category": "Pantry",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Dry ingredient for the beverage or bakery station",
+    "shelf": 5,
+    "alert": 5,
+    "target": 30,
+    "price": 5.65
+  },
+  {
+    "name": "Brown sugar",
+    "category": "Pantry",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Dry ingredient for the beverage or bakery station",
+    "shelf": 12,
+    "alert": 5,
+    "target": 30,
+    "price": 7.02
+  },
+  {
+    "name": "Cinnamon powder",
+    "category": "Pantry",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Dry ingredient for the beverage or bakery station",
+    "shelf": 19,
+    "alert": 5,
+    "target": 30,
+    "price": 8.39
+  },
+  {
+    "name": "Dark chocolate chips",
+    "category": "Pantry",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Dry ingredient for the beverage or bakery station",
+    "shelf": 2,
+    "alert": 5,
+    "target": 30,
+    "price": 9.76
+  },
+  {
+    "name": "Shredded coconut",
+    "category": "Pantry",
+    "unit": "bags",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Dry ingredient for the beverage or bakery station",
+    "shelf": 9,
+    "alert": 5,
+    "target": 30,
+    "price": 11.13
+  },
+  {
+    "name": "Butter croissants",
+    "category": "Bakery",
+    "unit": "trays",
+    "sizes": [
+      "6 count",
+      "12 count",
+      "24 count"
+    ],
+    "spec": "Ready-to-serve bakery assortment by tray",
+    "shelf": 16,
+    "alert": 5,
+    "target": 30,
+    "price": 12.5
+  },
+  {
+    "name": "Almond croissants",
+    "category": "Bakery",
+    "unit": "trays",
+    "sizes": [
+      "6 count",
+      "12 count",
+      "24 count"
+    ],
+    "spec": "Ready-to-serve bakery assortment by tray",
+    "shelf": 23,
+    "alert": 5,
+    "target": 30,
+    "price": 13.87
+  },
+  {
+    "name": "Chocolate croissants",
+    "category": "Bakery",
+    "unit": "trays",
+    "sizes": [
+      "6 count",
+      "12 count",
+      "24 count"
+    ],
+    "spec": "Ready-to-serve bakery assortment by tray",
+    "shelf": 6,
+    "alert": 5,
+    "target": 30,
+    "price": 15.24
+  },
+  {
+    "name": "Blueberry muffins",
+    "category": "Bakery",
+    "unit": "trays",
+    "sizes": [
+      "6 count",
+      "12 count",
+      "24 count"
+    ],
+    "spec": "Ready-to-serve bakery assortment by tray",
+    "shelf": 13,
+    "alert": 5,
+    "target": 30,
+    "price": 16.61
+  },
+  {
+    "name": "Double chocolate muffins",
+    "category": "Bakery",
+    "unit": "trays",
+    "sizes": [
+      "6 count",
+      "12 count",
+      "24 count"
+    ],
+    "spec": "Ready-to-serve bakery assortment by tray",
+    "shelf": 20,
+    "alert": 5,
+    "target": 30,
+    "price": 17.98
+  },
+  {
+    "name": "Lemon scones",
+    "category": "Bakery",
+    "unit": "trays",
+    "sizes": [
+      "6 count",
+      "12 count",
+      "24 count"
+    ],
+    "spec": "Ready-to-serve bakery assortment by tray",
+    "shelf": 3,
+    "alert": 5,
+    "target": 30,
+    "price": 4.35
+  },
+  {
+    "name": "Cinnamon rolls",
+    "category": "Bakery",
+    "unit": "trays",
+    "sizes": [
+      "6 count",
+      "12 count",
+      "24 count"
+    ],
+    "spec": "Ready-to-serve bakery assortment by tray",
+    "shelf": 10,
+    "alert": 5,
+    "target": 30,
+    "price": 5.72
+  },
+  {
+    "name": "Banana bread slices",
+    "category": "Bakery",
+    "unit": "trays",
+    "sizes": [
+      "6 count",
+      "12 count",
+      "24 count"
+    ],
+    "spec": "Ready-to-serve bakery assortment by tray",
+    "shelf": 17,
+    "alert": 5,
+    "target": 30,
+    "price": 7.09
+  },
+  {
+    "name": "Chocolate chip cookies",
+    "category": "Bakery",
+    "unit": "trays",
+    "sizes": [
+      "6 count",
+      "12 count",
+      "24 count"
+    ],
+    "spec": "Ready-to-serve bakery assortment by tray",
+    "shelf": 24,
+    "alert": 5,
+    "target": 30,
+    "price": 8.46
+  },
+  {
+    "name": "Plain bagels",
+    "category": "Bakery",
+    "unit": "trays",
+    "sizes": [
+      "6 count",
+      "12 count",
+      "24 count"
+    ],
+    "spec": "Ready-to-serve bakery assortment by tray",
+    "shelf": 7,
+    "alert": 5,
+    "target": 30,
+    "price": 9.83
+  },
+  {
+    "name": "Paper cups",
+    "category": "Drinkware",
+    "unit": "boxes",
+    "sizes": [
+      "8 oz",
+      "12 oz",
+      "16 oz"
+    ],
+    "spec": "Food-service cup, 100 pieces per box",
+    "shelf": 14,
+    "alert": 5,
+    "target": 30,
+    "price": 11.2
+  },
+  {
+    "name": "Double-wall hot cups",
+    "category": "Drinkware",
+    "unit": "boxes",
+    "sizes": [
+      "8 oz",
+      "12 oz",
+      "16 oz"
+    ],
+    "spec": "Food-service cup, 100 pieces per box",
+    "shelf": 21,
+    "alert": 5,
+    "target": 30,
+    "price": 12.57
+  },
+  {
+    "name": "Ripple-wall cups",
+    "category": "Drinkware",
+    "unit": "boxes",
+    "sizes": [
+      "8 oz",
+      "12 oz",
+      "16 oz"
+    ],
+    "spec": "Food-service cup, 100 pieces per box",
+    "shelf": 4,
+    "alert": 5,
+    "target": 30,
+    "price": 13.94
+  },
+  {
+    "name": "Clear iced cups",
+    "category": "Drinkware",
+    "unit": "boxes",
+    "sizes": [
+      "8 oz",
+      "12 oz",
+      "16 oz"
+    ],
+    "spec": "Food-service cup, 100 pieces per box",
+    "shelf": 11,
+    "alert": 5,
+    "target": 30,
+    "price": 15.31
+  },
+  {
+    "name": "Compostable cold cups",
+    "category": "Drinkware",
+    "unit": "boxes",
+    "sizes": [
+      "8 oz",
+      "12 oz",
+      "16 oz"
+    ],
+    "spec": "Food-service cup, 100 pieces per box",
+    "shelf": 18,
+    "alert": 5,
+    "target": 30,
+    "price": 16.68
+  },
+  {
+    "name": "Kraft hot cups",
+    "category": "Drinkware",
+    "unit": "boxes",
+    "sizes": [
+      "8 oz",
+      "12 oz",
+      "16 oz"
+    ],
+    "spec": "Food-service cup, 100 pieces per box",
+    "shelf": 25,
+    "alert": 5,
+    "target": 30,
+    "price": 18.05
+  },
+  {
+    "name": "White hot cups",
+    "category": "Drinkware",
+    "unit": "boxes",
+    "sizes": [
+      "8 oz",
+      "12 oz",
+      "16 oz"
+    ],
+    "spec": "Food-service cup, 100 pieces per box",
+    "shelf": 8,
+    "alert": 5,
+    "target": 30,
+    "price": 4.42
+  },
+  {
+    "name": "Printed takeaway cups",
+    "category": "Drinkware",
+    "unit": "boxes",
+    "sizes": [
+      "8 oz",
+      "12 oz",
+      "16 oz"
+    ],
+    "spec": "Food-service cup, 100 pieces per box",
+    "shelf": 15,
+    "alert": 5,
+    "target": 30,
+    "price": 5.79
+  },
+  {
+    "name": "Reusable plastic cups",
+    "category": "Drinkware",
+    "unit": "boxes",
+    "sizes": [
+      "8 oz",
+      "12 oz",
+      "16 oz"
+    ],
+    "spec": "Food-service cup, 100 pieces per box",
+    "shelf": 22,
+    "alert": 5,
+    "target": 30,
+    "price": 7.16
+  },
+  {
+    "name": "Insulated foam cups",
+    "category": "Drinkware",
+    "unit": "boxes",
+    "sizes": [
+      "8 oz",
+      "12 oz",
+      "16 oz"
+    ],
+    "spec": "Food-service cup, 100 pieces per box",
+    "shelf": 5,
+    "alert": 5,
+    "target": 30,
+    "price": 8.53
+  },
+  {
+    "name": "Takeaway lids",
+    "category": "Service supplies",
+    "unit": "packs",
+    "sizes": [
+      "50 count",
+      "100 count",
+      "250 count"
+    ],
+    "spec": "Counter-service supplies by pack",
+    "shelf": 12,
+    "alert": 5,
+    "target": 30,
+    "price": 9.9
+  },
+  {
+    "name": "Flat cold cup lids",
+    "category": "Service supplies",
+    "unit": "packs",
+    "sizes": [
+      "50 count",
+      "100 count",
+      "250 count"
+    ],
+    "spec": "Counter-service supplies by pack",
+    "shelf": 19,
+    "alert": 5,
+    "target": 30,
+    "price": 11.27
+  },
+  {
+    "name": "Dome lids",
+    "category": "Service supplies",
+    "unit": "packs",
+    "sizes": [
+      "50 count",
+      "100 count",
+      "250 count"
+    ],
+    "spec": "Counter-service supplies by pack",
+    "shelf": 2,
+    "alert": 5,
+    "target": 30,
+    "price": 12.64
+  },
+  {
+    "name": "Cup sleeves",
+    "category": "Service supplies",
+    "unit": "packs",
+    "sizes": [
+      "50 count",
+      "100 count",
+      "250 count"
+    ],
+    "spec": "Counter-service supplies by pack",
+    "shelf": 9,
+    "alert": 5,
+    "target": 30,
+    "price": 14.01
+  },
+  {
+    "name": "Paper straws",
+    "category": "Service supplies",
+    "unit": "packs",
+    "sizes": [
+      "50 count",
+      "100 count",
+      "250 count"
+    ],
+    "spec": "Counter-service supplies by pack",
+    "shelf": 16,
+    "alert": 5,
+    "target": 30,
+    "price": 15.38
+  },
+  {
+    "name": "Wooden stirrers",
+    "category": "Service supplies",
+    "unit": "packs",
+    "sizes": [
+      "50 count",
+      "100 count",
+      "250 count"
+    ],
+    "spec": "Counter-service supplies by pack",
+    "shelf": 23,
+    "alert": 5,
+    "target": 30,
+    "price": 16.75
+  },
+  {
+    "name": "Cocktail napkins",
+    "category": "Service supplies",
+    "unit": "packs",
+    "sizes": [
+      "50 count",
+      "100 count",
+      "250 count"
+    ],
+    "spec": "Counter-service supplies by pack",
+    "shelf": 6,
+    "alert": 5,
+    "target": 30,
+    "price": 18.12
+  },
+  {
+    "name": "Lunch napkins",
+    "category": "Service supplies",
+    "unit": "packs",
+    "sizes": [
+      "50 count",
+      "100 count",
+      "250 count"
+    ],
+    "spec": "Counter-service supplies by pack",
+    "shelf": 13,
+    "alert": 5,
+    "target": 30,
+    "price": 4.49
+  },
+  {
+    "name": "Pastry bags",
+    "category": "Service supplies",
+    "unit": "packs",
+    "sizes": [
+      "50 count",
+      "100 count",
+      "250 count"
+    ],
+    "spec": "Counter-service supplies by pack",
+    "shelf": 20,
+    "alert": 5,
+    "target": 30,
+    "price": 5.86
+  },
+  {
+    "name": "Drink carriers",
+    "category": "Service supplies",
+    "unit": "packs",
+    "sizes": [
+      "50 count",
+      "100 count",
+      "250 count"
+    ],
+    "spec": "Counter-service supplies by pack",
+    "shelf": 3,
+    "alert": 5,
+    "target": 30,
+    "price": 7.23
+  },
+  {
+    "name": "Cream cheese",
+    "category": "Sandwich bar",
+    "unit": "packs",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Ingredient pack for caf\u00e9 sandwiches",
+    "shelf": 10,
+    "alert": 5,
+    "target": 30,
+    "price": 8.6
+  },
+  {
+    "name": "Cheddar slices",
+    "category": "Sandwich bar",
+    "unit": "packs",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Ingredient pack for caf\u00e9 sandwiches",
+    "shelf": 17,
+    "alert": 5,
+    "target": 30,
+    "price": 9.97
+  },
+  {
+    "name": "Swiss cheese slices",
+    "category": "Sandwich bar",
+    "unit": "packs",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Ingredient pack for caf\u00e9 sandwiches",
+    "shelf": 24,
+    "alert": 5,
+    "target": 30,
+    "price": 11.34
+  },
+  {
+    "name": "Mozzarella slices",
+    "category": "Sandwich bar",
+    "unit": "packs",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Ingredient pack for caf\u00e9 sandwiches",
+    "shelf": 7,
+    "alert": 5,
+    "target": 30,
+    "price": 12.71
+  },
+  {
+    "name": "Hummus",
+    "category": "Sandwich bar",
+    "unit": "packs",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Ingredient pack for caf\u00e9 sandwiches",
+    "shelf": 14,
+    "alert": 5,
+    "target": 30,
+    "price": 14.08
+  },
+  {
+    "name": "Basil pesto",
+    "category": "Sandwich bar",
+    "unit": "packs",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Ingredient pack for caf\u00e9 sandwiches",
+    "shelf": 21,
+    "alert": 5,
+    "target": 30,
+    "price": 15.45
+  },
+  {
+    "name": "Roasted peppers",
+    "category": "Sandwich bar",
+    "unit": "packs",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Ingredient pack for caf\u00e9 sandwiches",
+    "shelf": 4,
+    "alert": 5,
+    "target": 30,
+    "price": 16.82
+  },
+  {
+    "name": "Baby spinach",
+    "category": "Sandwich bar",
+    "unit": "packs",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Ingredient pack for caf\u00e9 sandwiches",
+    "shelf": 11,
+    "alert": 5,
+    "target": 30,
+    "price": 18.19
+  },
+  {
+    "name": "Turkey slices",
+    "category": "Sandwich bar",
+    "unit": "packs",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Ingredient pack for caf\u00e9 sandwiches",
+    "shelf": 18,
+    "alert": 5,
+    "target": 30,
+    "price": 4.56
+  },
+  {
+    "name": "Smoked salmon",
+    "category": "Sandwich bar",
+    "unit": "packs",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "spec": "Ingredient pack for caf\u00e9 sandwiches",
+    "shelf": 25,
+    "alert": 5,
+    "target": 30,
+    "price": 5.93
+  },
+  {
+    "name": "Still water",
+    "category": "Cold drinks",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "330 mL",
+      "500 mL"
+    ],
+    "spec": "Bottled beverage for the grab-and-go case",
+    "shelf": 8,
+    "alert": 5,
+    "target": 30,
+    "price": 7.3
+  },
+  {
+    "name": "Sparkling water",
+    "category": "Cold drinks",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "330 mL",
+      "500 mL"
+    ],
+    "spec": "Bottled beverage for the grab-and-go case",
+    "shelf": 15,
+    "alert": 5,
+    "target": 30,
+    "price": 8.67
+  },
+  {
+    "name": "Orange juice",
+    "category": "Cold drinks",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "330 mL",
+      "500 mL"
+    ],
+    "spec": "Bottled beverage for the grab-and-go case",
+    "shelf": 22,
+    "alert": 5,
+    "target": 30,
+    "price": 10.04
+  },
+  {
+    "name": "Apple juice",
+    "category": "Cold drinks",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "330 mL",
+      "500 mL"
+    ],
+    "spec": "Bottled beverage for the grab-and-go case",
+    "shelf": 5,
+    "alert": 5,
+    "target": 30,
+    "price": 11.41
+  },
+  {
+    "name": "Grapefruit juice",
+    "category": "Cold drinks",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "330 mL",
+      "500 mL"
+    ],
+    "spec": "Bottled beverage for the grab-and-go case",
+    "shelf": 12,
+    "alert": 5,
+    "target": 30,
+    "price": 12.78
+  },
+  {
+    "name": "Lemonade",
+    "category": "Cold drinks",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "330 mL",
+      "500 mL"
+    ],
+    "spec": "Bottled beverage for the grab-and-go case",
+    "shelf": 19,
+    "alert": 5,
+    "target": 30,
+    "price": 14.15
+  },
+  {
+    "name": "Ginger beer",
+    "category": "Cold drinks",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "330 mL",
+      "500 mL"
+    ],
+    "spec": "Bottled beverage for the grab-and-go case",
+    "shelf": 2,
+    "alert": 5,
+    "target": 30,
+    "price": 15.52
+  },
+  {
+    "name": "Peach iced tea",
+    "category": "Cold drinks",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "330 mL",
+      "500 mL"
+    ],
+    "spec": "Bottled beverage for the grab-and-go case",
+    "shelf": 9,
+    "alert": 5,
+    "target": 30,
+    "price": 16.89
+  },
+  {
+    "name": "Berry kombucha",
+    "category": "Cold drinks",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "330 mL",
+      "500 mL"
+    ],
+    "spec": "Bottled beverage for the grab-and-go case",
+    "shelf": 16,
+    "alert": 5,
+    "target": 30,
+    "price": 18.26
+  },
+  {
+    "name": "Coconut water",
+    "category": "Cold drinks",
+    "unit": "bottles",
+    "sizes": [
+      "250 mL",
+      "330 mL",
+      "500 mL"
+    ],
+    "spec": "Bottled beverage for the grab-and-go case",
+    "shelf": 23,
+    "alert": 5,
+    "target": 30,
+    "price": 4.63
+  }
+]

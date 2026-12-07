@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Procurement Copilot</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="workspace.css">
+  <style>[v-cloak]{display:none}section{margin-top:20px}select,textarea{font:inherit;padding:9px;border:1px solid #9eb5aa;border-radius:7px}button:disabled{opacity:.5;cursor:wait}.notice{padding:14px;background:#fff0cf;color:#59370c}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:12px;border-bottom:1px solid #ccc}</style>
+</head>
+<body>
+<div id="app" v-cloak>
+<header><strong><b>P</b>Procurement Copilot</strong><nav>
+  <button v-for="[id,label] in navigation" :aria-current="page===id" @click="page=id">{{label}}</button>
+</nav></header>
+<main>
+<p v-if="message" class="notice" role="status">{{message}}</p>
+<p v-if="!store">Loading your store…</p>
+<template v-else>
+<template v-if="page==='stock'">
+  <div class="row"><h1>Stock overview</h1><button class="primary" @click="newProduct">+ Add product</button></div>
+  <div class="cards"><div class="card">Products<strong>{{store.items.length}}</strong></div><div class="card">Low stock<strong>{{lowCount}}</strong></div><div class="card">Open orders<strong>{{store.orders.filter(o=>!o.received).length}}</strong></div></div>
+  <section><h2>Store inventory</h2><label>Search products <input v-model="search" placeholder="Enter a product name"></label>
+    <label><input type="checkbox" v-model="lowOnly"> Show low stock only</label><label><input type="checkbox" v-model="dueOnly"> Due for review</label>
+    <div class="line row" v-for="{p,i} in filtered"><div><strong>{{p.name}}</strong><div class="muted">{{p.shelf}} {{p.unit}} on shelf · {{pending(i)}} on order</div></div><span class="pill" :class="{low:p.shelf<=p.alert}">{{p.shelf<=p.alert?'Low stock':'In stock'}}</span><button @click="editCount(i)">Count & schedule</button><button @click="compare(i)">Reorder</button></div>
+    <p v-if="!filtered.length">No matching products.</p>
+  </section>
+</template>
+<template v-if="page==='catalog'">
+<h1>Product catalog</h1><section class="catalog-tools"><label>Search products <input v-model="search"></label><label>Category <select v-model="category"><option value="">All categories</option><option v-for="c in categories">{{c}}</option></select></label></section>
+<p>{{catalog.length}} of {{store.items.length}} products</p>
+<details class="product" v-for="{p,i} in catalog"><summary><strong>{{p.name}}</strong><small>{{p.category}}</small></summary>
+<fieldset><legend>Sizes to keep on your checklist</legend><label v-for="size in p.sizes"><input type="checkbox" :checked="(p.checkedSizes||[]).includes(size)" :disabled="busy" @change="toggleSize(i,size,$event.target.checked)"> {{size}}</label></fieldset>
+<p>{{p.spec}}</p><dl><dt>Ordering unit</dt><dd>{{p.unit}}</dd><dt>On shelf</dt><dd>{{p.shelf}}</dd><dt>On order</dt><dd>{{pending(i)}}</dd><dt>Low-stock alert</dt><dd>{{p.alert}}</dd><dt>Desired stock</dt><dd>{{p.target}}</dd></dl></details>
+</template>
+<template v-if="page==='count'">
+<h1>Count & schedule</h1><section><h2>{{selected.name}}</h2><p>{{pending(current)}} {{selected.unit}} already on order</p><form @submit.prevent="saveCount"><label>Physical count <input type="number" min="0" max="1000000" required v-model.number="count.shelf"></label><label>Review every <input type="number" min="1" max="365" required v-model.number="count.interval"> days</label><label>Target stock <input type="number" min="1" max="1000000" required v-model.number="count.target"></label><button :disabled="busy">Save review</button> <button type="button" @click="page='stock'">Cancel</button></form></section>
+</template>
+<template v-if="page==='compare'">
+<h1>Compare & order</h1><h2>{{selected.name}}</h2><section><p>{{selected.shelf}} on shelf + {{pending(current)}} on order. Target stock is {{selected.target}} {{selected.unit}}.</p><label>Order quantity <input type="number" min="1" max="100000" v-model.number="quantity"></label></section>
+<div class="cards"><div class="card" v-for="offer in offers"><h2>{{offer.name}}</h2><p>{{money(offer.unit)}} per unit · {{money(offer.delivery)}} delivery</p><strong>{{money(offer.total)}}</strong><p>Delivered total</p><button :disabled="!validQuantity" @click="draft=offer;page='review'">Review order</button></div></div><small>Sample supplier prices in USD.</small>
+</template>
+<template v-if="page==='review'"><h1>Review your order</h1><section><h2>{{selected.name}}</h2><p>{{quantity}} {{selected.unit}} from {{draft.name}}</p><h2>Delivered total {{money(draft.total)}}</h2><p>{{delivery}}</p><button @click="page='compare'">Back</button> <button class="primary" :disabled="busy" @click="confirmOrder">Confirm order</button></section></template>
+<template v-if="page==='orders'"><h1>My orders</h1><section><h2>Order history</h2><div class="line row" v-for="o in store.orders"><div><strong>{{store.items[o.i].name}}</strong><div>{{o.qty}} {{store.items[o.i].unit}} · {{o.supplier}} · {{money(o.total)}}</div><small>{{o.deliveryDetails}}</small></div><span class="pill">{{o.received?'Received':'Ordered'}}</span><button v-if="!o.received" :disabled="busy" @click="receive(o.id)">Mark as received</button></div><p v-if="!store.orders.length">Your confirmed orders will appear here.</p></section></template>
+<template v-if="page==='add'"><h1>Add product</h1><section><form @submit.prevent="addProduct"><label>Product name <input required maxlength="60" v-model="product.name"></label><label>Ordering unit <input required v-model="product.unit"></label><label>Category <input required v-model="product.category"></label><label>Specifications <input v-model="product.spec"></label><label>Sizes, comma-separated <input v-model="sizeText"></label><label v-for="[key,label] in [['shelf','On shelf'],['alert','Low-stock alert'],['target','Desired stock'],['price','Sample unit price'] ]">{{label}} <input type="number" min="0" max="1000000" :step="key==='price'?'.01':'1'" required v-model.number="product[key]"></label><button class="primary" :disabled="busy">Save product</button> <button type="button" @click="page='stock'">Cancel</button></form></section></template>
+<template v-if="page==='sales'"><h1>Record sales</h1><section><p>Record a quantity sold in the product’s inventory unit. Payments are simulated.</p><form @submit.prevent="recordSale"><label>Product <select v-model.number="sale.i"><option v-for="(p,i) in store.items" :value="i">{{p.name}} ({{p.unit}})</option></select></label><label>Quantity sold <input type="number" min="1" max="100000" required v-model.number="sale.quantity"></label><label>Selling price per unit ($) <input type="number" min="0" max="1000000" step=".01" required v-model.number="sale.price"></label><button class="primary" :disabled="busy">Record demo sale</button></form></section></template>
+<template v-if="page==='reports'"><h1>Reports</h1><div class="cards"><div class="card">Units sold<strong>{{store.sales.reduce((n,s)=>n+s.quantity,0)}}</strong></div><div class="card">Sales value<strong>{{money(store.sales.reduce((n,s)=>n+s.total,0))}}</strong></div><div class="card">Order value<strong>{{money(store.orders.reduce((n,o)=>n+o.total,0))}}</strong></div></div><section><h2>Sales by product</h2><div class="line row" v-for="s in salesReport"><strong>{{s.name}}</strong><span>{{s.quantity}} sold</span><span>{{money(s.total)}}</span></div><p v-if="!store.sales.length">Record a sale to see your totals.</p></section><section><h2>Recent sales</h2><div class="line row" v-for="s in store.sales"><strong>{{s.name}}</strong><span>{{s.quantity}} · {{money(s.total)}}</span><small>{{new Date(s.created).toLocaleString()}}</small></div></section></template>
+<template v-if="page==='profile'"><h1>My profile</h1><p class="muted">Manage the store and receiving details used on your orders.</p><form @submit.prevent="saveProfile"><details class="profile-section product" v-for="(group,index) in profileGroups" :open="index===0"><summary>{{group.title}}</summary><div class="fields"><label v-for="[key,label] in group.fields">{{label}}<input maxlength="180" v-model="profile[key]"></label></div></details><section><h2>Website settings</h2><label>Preferred supplier <select v-model="profile.preferred"><option value="">No preference</option><option v-for="v in vendors">{{v}}</option></select></label><label>Theme <select v-model="profile.theme"><option>Automatic</option><option>Light</option><option>Dark</option></select></label><label><input type="checkbox" v-model="profile.lowDefault"> Open stock with the low-stock filter enabled</label></section><div class="savebar"><button class="primary" :disabled="busy">Save profile</button></div></form><section><h2>Help & feedback</h2><form @submit.prevent="saveFeedback"><label>Message type <select v-model="feedback.type"><option>Report a difficulty</option><option>Feedback</option></select></label><label>Message <textarea required maxlength="1500" v-model="feedback.message"></textarea></label><button :disabled="busy">Save message</button></form><p v-for="m in store.messages"><strong>{{m.type}}</strong> · {{m.message}}</p></section><section><h2>About us</h2><p>Procurement Copilot helps coffee-shop teams count supplies, compare sample vendor quotes and plan the next delivery.</p></section></template>
+<footer>Classroom demo · Sample supplier quotes · Changes saved in MongoDB</footer>
+</template></main></div>
+<script src="/vue.js"></script><script src="/vue-app.js"></script>
+</body></html>
