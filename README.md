@@ -1,4 +1,4 @@
-# Procurement Copilot — Vue and Express edition
+# StockScout— Vue and Express edition
 
 This edition reuses the original Demo site's base CSS, workspace CSS and product catalog. Vue renders the inventory, catalog, counting, supplier comparison, order review, receiving, profile and reporting screens. Express saves the shared store in MongoDB. The sales page records simulated sales and deducts inventory.
 
