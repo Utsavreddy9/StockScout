@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Procurement Copilot</title>
+  <title>StockScout</title>
   <link rel="stylesheet" href="base.css">
   <link rel="stylesheet" href="workspace.css">
   <style>
@@ -51,7 +51,7 @@
 
 <body>
   <div id="app" v-cloak>
-    <header><strong><b>P</b>Procurement Copilot</strong>
+    <header><strong><b>S</b>StockScout</strong>
       <nav>
         <button v-for="[id,label] in navigation" :aria-current="page===id" @click="page=id">{{label}}</button>
       </nav>
@@ -77,8 +77,7 @@
             <div class="line row" v-for="{p,i} in filtered">
               <div><strong>{{p.name}}</strong>
                 <div class="muted">{{p.shelf}} {{p.unit}} on shelf · {{pending(i)}} on order</div>
-              </div><span class="pill" :class="{low:p.shelf<=p.alert}">{{p.shelf<=p.alert?'Low stock':'In
-                  stock'}}</span><button @click="editCount(i)">Count & schedule</button><button
+              </div><span class="pill" :class="{low:p.shelf<=p.alert}">{{p.shelf<=p.alert?'Low stock':'In stock'}}</span><button @click="editCount(i)">Count & schedule</button><button
                     @click="compare(i)">Reorder</button>
             </div>
             <p v-if="!filtered.length">No matching products.</p>
@@ -246,7 +245,7 @@
           </section>
           <section>
             <h2>About us</h2>
-            <p>Procurement Copilot helps coffee-shop teams count supplies, compare sample vendor quotes and plan the
+            <p>StockScout helps coffee-shop teams count supplies, compare sample vendor quotes and plan the
               next delivery.</p>
           </section>
         </template>
